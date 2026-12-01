@@ -1,0 +1,10 @@
+{
+  "extraPaths": [
+    ".",
+    "./database"
+  ],
+  "reportMissingImports": "none",
+  "reportMissingModuleSource": "none",
+  "reportUndefinedVariable": "none",
+  "pythonVersion": "3.10"
+}
